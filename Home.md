@@ -30,6 +30,9 @@
 
 ## 业务模块设计
 
+## 技术栈
+- Springboot 后台 ： Spring SprigMVC themleaf（前端模板） jpa（数据库操作）
+- mysql数据库
 
 
 
